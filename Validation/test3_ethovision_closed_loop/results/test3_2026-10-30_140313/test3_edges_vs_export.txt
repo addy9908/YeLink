@@ -1,0 +1,11 @@
+Test 3: edge time minus exported zone event (median of each line removed); one frame = 33.3 ms
+Entries 35, exits 35 in the EthoVision export
+
+IO box: n = 70, range -12.0 to +34.7 ms, IQR -2.9 to +4.2 ms; events more than one frame late: 1  [exit 35 at export t = 595.8 s: +34.7 ms]
+YeLink: n = 70, range -14.0 to +37.7 ms, IQR -3.1 to +5.7 ms; events more than one frame late: 1  [exit 35 at export t = 595.8 s: +37.7 ms]
+
+Correlation of the two lines across zone events (offsets with the median of each line and edge type removed):
+  all events: n = 70, Pearson r = 0.84 (R2 = 0.70), Spearman rho = 0.67, permutation p = 0.0000; shared variance 85% (IO box) and 82% (YeLink); SD of the YeLink minus IO-box difference 5.1 ms
+  without events more than one frame from the line: n = 69, Pearson r = 0.79 (R2 = 0.63), Spearman rho = 0.65, permutation p = 0.0000; shared variance 79% (IO box) and 79% (YeLink); SD of the YeLink minus IO-box difference 5.1 ms
+  entrys: n = 35, Pearson r = 0.79 (R2 = 0.63), Spearman rho = 0.68, permutation p = 0.0000; shared variance 87% (IO box) and 72% (YeLink); SD of the YeLink minus IO-box difference 5.7 ms
+  exits: n = 35, Pearson r = 0.88 (R2 = 0.78), Spearman rho = 0.73, permutation p = 0.0000; shared variance 84% (IO box) and 93% (YeLink); SD of the YeLink minus IO-box difference 4.4 ms

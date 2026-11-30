@@ -1,0 +1,36 @@
+YeLink Test 2/3 - run 2026-10-30_105416
+Commands: 130   connected: 130
+Edges recorded: 236   unexplained edges: 0
+Clock sync: 118 samples, RTT median 0.50 ms, fit residual RMS 34 us, drift 0.8 ppm
+
+Latency (command sent by client -> pin edge on logger)
+  ON  (rising edge): n=118, median 3.655, p95 6.880, min 3.193, max 8.429 ms
+  OFF (falling edge): n=25, median 3.040, p95 3.379, min 2.202, max 3.440 ms
+  (load the adapter log CSV to also get latency from the adapter's receipt stamp)
+
+Duration accuracy of timed pulses (measured high time minus commanded d)
+  d = 0.05 s: n=10, median -1.233, p95 -0.872, min -1.642, max -0.841 ms
+  d = 0.1 s: n=10, median -1.289, p95 -0.211, min -1.633, max 0.029 ms
+  d = 0.5 s: n=39, median -0.202, p95 0.652, min -0.863, max 0.777 ms
+  d = 1 s: n=10, median -0.079, p95 0.369, min -1.113, max 0.393 ms
+  d = 2 s: n=10, median -0.328, p95 0.541, min -0.836, max 0.959 ms
+  d = 5 s: n=10, median 0.318, p95 0.588, min -0.525, max 0.644 ms
+
+Latch on/off (measured high time minus commanded hold)
+  n=15: n=15, median -0.478, p95 -0.169, min -4.284, max -0.149 ms
+
+Cancel (v=0 sent during a 5 s pulse)
+  measured - commanded high time, n=10: n=10, median -0.660, p95 -0.223, min -1.379, max -0.121 ms
+  late falling edges from a surviving timer: 0 of 10
+
+Batches: 10 sent; parts switched in command order in 10
+  spread between first and last rising edge: n=10, median 2.992, p95 4.522, min 1.470, max 4.524 ms
+
+Malformed commands: 6 sent; edges on any monitored pin within 1 s: 0
+
+All-off on closing the adapter window:
+  pin 2: fell -4640 ms relative to the button press
+  pin 3: fell -4639 ms relative to the button press
+  pin 4: fell -4638 ms relative to the button press
+  pin 5: fell -4637 ms relative to the button press
+  pin levels after close (Teensy): {'2': 0, '3': 0, '4': 0, '5': 0}

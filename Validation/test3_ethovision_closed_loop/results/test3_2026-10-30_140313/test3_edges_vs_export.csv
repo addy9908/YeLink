@@ -1,0 +1,141 @@
+line,event,index,export_time_s,edge_minus_export_ms
+IO box,entry,1,2.733,2.88
+IO box,entry,2,31.467,-1.32
+IO box,entry,3,47.000,-5.43
+IO box,entry,4,66.600,-2.57
+IO box,entry,5,75.200,23.36
+IO box,entry,6,93.467,2.23
+IO box,entry,7,107.600,1.12
+IO box,entry,8,107.733,-5.88
+IO box,entry,9,119.000,-11.97
+IO box,entry,10,153.200,31.78
+IO box,entry,11,163.433,2.73
+IO box,entry,12,174.966,-3.38
+IO box,entry,13,190.733,3.51
+IO box,entry,14,200.733,-2.57
+IO box,entry,15,218.533,-1.70
+IO box,entry,16,239.900,4.14
+IO box,entry,17,252.500,-2.94
+IO box,entry,18,264.133,-7.03
+IO box,entry,19,282.166,-7.16
+IO box,entry,20,304.400,-4.30
+IO box,entry,21,333.500,14.46
+IO box,entry,22,351.233,-5.67
+IO box,entry,23,359.700,0.27
+IO box,entry,24,375.400,4.15
+IO box,entry,25,396.266,0.00
+IO box,entry,26,416.566,12.85
+IO box,entry,27,432.033,-3.26
+IO box,entry,28,442.700,-0.33
+IO box,entry,29,464.800,1.50
+IO box,entry,30,475.666,3.42
+IO box,entry,31,497.566,-1.74
+IO box,entry,32,514.199,2.13
+IO box,entry,33,527.599,4.04
+IO box,entry,34,573.833,5.69
+IO box,entry,35,594.166,-1.45
+IO box,exit,1,15.367,-0.45
+IO box,exit,2,37.533,30.21
+IO box,exit,3,56.967,-3.08
+IO box,exit,4,66.733,6.77
+IO box,exit,5,76.733,5.62
+IO box,exit,6,102.367,2.22
+IO box,exit,7,107.667,-5.85
+IO box,exit,8,114.833,-9.96
+IO box,exit,9,129.300,-0.18
+IO box,exit,10,160.500,6.34
+IO box,exit,11,172.233,8.17
+IO box,exit,12,183.000,0.00
+IO box,exit,13,197.933,11.78
+IO box,exit,14,213.666,-1.47
+IO box,exit,15,220.600,-2.57
+IO box,exit,16,244.333,-2.93
+IO box,exit,17,261.933,-2.19
+IO box,exit,18,268.766,1.70
+IO box,exit,19,283.766,-0.53
+IO box,exit,20,310.233,2.08
+IO box,exit,21,339.833,5.63
+IO box,exit,22,352.833,-11.56
+IO box,exit,23,369.833,4.17
+IO box,exit,24,378.266,6.04
+IO box,exit,25,397.766,-4.25
+IO box,exit,26,418.400,-7.56
+IO box,exit,27,434.266,2.20
+IO box,exit,28,454.233,7.89
+IO box,exit,29,471.600,5.63
+IO box,exit,30,485.333,-0.58
+IO box,exit,31,499.533,-9.79
+IO box,exit,32,515.633,1.95
+IO box,exit,33,536.266,-1.35
+IO box,exit,34,588.299,-3.14
+IO box,exit,35,595.766,34.74
+YeLink,entry,1,2.733,13.29
+YeLink,entry,2,31.467,-7.17
+YeLink,entry,3,47.000,-4.26
+YeLink,entry,4,66.600,-7.27
+YeLink,entry,5,75.200,20.92
+YeLink,entry,6,93.467,6.60
+YeLink,entry,7,107.600,-2.91
+YeLink,entry,8,107.733,-3.82
+YeLink,entry,9,119.000,-14.00
+YeLink,entry,10,153.200,26.45
+YeLink,entry,11,163.433,7.25
+YeLink,entry,12,174.966,3.94
+YeLink,entry,13,190.733,12.49
+YeLink,entry,14,200.733,-4.47
+YeLink,entry,15,218.533,9.03
+YeLink,entry,16,239.900,-1.84
+YeLink,entry,17,252.500,-9.61
+YeLink,entry,18,264.133,-8.57
+YeLink,entry,19,282.166,-1.68
+YeLink,entry,20,304.400,-5.62
+YeLink,entry,21,333.500,15.91
+YeLink,entry,22,351.233,3.73
+YeLink,entry,23,359.700,-5.21
+YeLink,entry,24,375.400,1.61
+YeLink,entry,25,396.266,0.39
+YeLink,entry,26,416.566,10.32
+YeLink,entry,27,432.033,-3.65
+YeLink,entry,28,442.700,-8.53
+YeLink,entry,29,464.800,0.00
+YeLink,entry,30,475.666,12.16
+YeLink,entry,31,497.566,5.16
+YeLink,entry,32,514.199,-2.87
+YeLink,entry,33,527.599,-3.65
+YeLink,entry,34,573.833,9.19
+YeLink,entry,35,594.166,6.89
+YeLink,exit,1,15.367,3.27
+YeLink,exit,2,37.533,26.19
+YeLink,exit,3,56.967,-0.79
+YeLink,exit,4,66.733,0.59
+YeLink,exit,5,76.733,2.62
+YeLink,exit,6,102.367,11.25
+YeLink,exit,7,107.667,-5.37
+YeLink,exit,8,114.833,-9.19
+YeLink,exit,9,129.300,0.19
+YeLink,exit,10,160.500,1.73
+YeLink,exit,11,172.233,5.86
+YeLink,exit,12,183.000,-2.52
+YeLink,exit,13,197.933,9.31
+YeLink,exit,14,213.666,-2.76
+YeLink,exit,15,220.600,-1.70
+YeLink,exit,16,244.333,-2.63
+YeLink,exit,17,261.933,5.31
+YeLink,exit,18,268.766,0.17
+YeLink,exit,19,283.766,1.92
+YeLink,exit,20,310.233,1.96
+YeLink,exit,21,339.833,1.00
+YeLink,exit,22,352.833,-3.13
+YeLink,exit,23,369.833,11.89
+YeLink,exit,24,378.266,-1.29
+YeLink,exit,25,397.766,-3.00
+YeLink,exit,26,418.400,-2.91
+YeLink,exit,27,434.266,1.91
+YeLink,exit,28,454.233,-0.23
+YeLink,exit,29,471.600,-1.15
+YeLink,exit,30,485.333,-0.49
+YeLink,exit,31,499.533,-8.13
+YeLink,exit,32,515.633,-3.36
+YeLink,exit,33,536.266,0.00
+YeLink,exit,34,588.299,-1.48
+YeLink,exit,35,595.766,37.75

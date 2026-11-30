@@ -1,0 +1,123 @@
+{
+  "video": {
+    "opens": true,
+    "fps": 30.0,
+    "frame_count": 18000,
+    "width": 400,
+    "height": 400,
+    "duration_s": 600.0,
+    "codec": "MJPG",
+    "sample_frames_read_ok": true
+  },
+  "preview": {
+    "opens": true,
+    "fps": 30.0,
+    "frame_count": 600,
+    "width": 400,
+    "height": 400,
+    "duration_s": 20.0,
+    "codec": "MJPG",
+    "sample_frames_read_ok": true
+  },
+  "layout": {
+    "chambers": 4,
+    "arrangement": "2x2 (\u7530)",
+    "each_chamber_cm": [
+      40,
+      40
+    ],
+    "each_chamber_px": [
+      200,
+      200
+    ],
+    "full_frame_px": [
+      400,
+      400
+    ],
+    "pixels_per_cm": 5
+  },
+  "geometry": {
+    "body_rump_to_nose_px_approx": 48,
+    "body_rump_to_nose_cm_approx": 9.6,
+    "max_body_width_px_approx": 22,
+    "max_body_width_cm_approx": 4.4,
+    "tail_separate": true,
+    "tail_length_from_rump_px_approx": 22,
+    "conservative_center_wall_margin_px": 46.0
+  },
+  "mouse_speed_stats": [
+    {
+      "mouse": 1,
+      "exploration_min": 4.400232290356774,
+      "exploration_max": 7.599632359382078,
+      "running_min": 26.001354731211162,
+      "running_max": 36.9872789984042,
+      "pause_frames": 294,
+      "actual_center_speed_max_cm_s": 36.987278998404214,
+      "center_x_range": [
+        46.00376674756552,
+        153.9259364127236
+      ],
+      "center_y_range": [
+        46.02127626520399,
+        153.97766985636855
+      ]
+    },
+    {
+      "mouse": 2,
+      "exploration_min": 4.400287724572834,
+      "exploration_max": 7.599952667519187,
+      "running_min": 26.001132647096988,
+      "running_max": 36.997536639494385,
+      "pause_frames": 350,
+      "actual_center_speed_max_cm_s": 36.997536639494434,
+      "center_x_range": [
+        46.01127328969173,
+        153.9985965090594
+      ],
+      "center_y_range": [
+        46.01390942269709,
+        153.99295212213786
+      ]
+    },
+    {
+      "mouse": 3,
+      "exploration_min": 4.400129547383985,
+      "exploration_max": 7.599590265697772,
+      "running_min": 26.00187544289126,
+      "running_max": 36.99709671315598,
+      "pause_frames": 214,
+      "actual_center_speed_max_cm_s": 36.997096713156004,
+      "center_x_range": [
+        46.0233918309191,
+        153.97745792326984
+      ],
+      "center_y_range": [
+        46.0101085105123,
+        153.99795400557295
+      ]
+    },
+    {
+      "mouse": 4,
+      "exploration_min": 4.400050055400395,
+      "exploration_max": 7.599850522393352,
+      "running_min": 26.000284068657045,
+      "running_max": 36.997354303245345,
+      "pause_frames": 205,
+      "actual_center_speed_max_cm_s": 36.9973543032453,
+      "center_x_range": [
+        46.02532990203106,
+        153.99674509339988
+      ],
+      "center_y_range": [
+        46.007395616409916,
+        153.95439280676771
+      ]
+    }
+  ],
+  "files": {
+    "avi_bytes": 162135548,
+    "preview_bytes": 5399546,
+    "csv_bytes": 6469209
+  }
+}

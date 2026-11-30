@@ -1,0 +1,14 @@
+YeLink Test 1 - run 2026-10-29_173946
+Date:      2026-10-29 17:41:26
+Target:    127.0.0.1:13000
+Commands:  D:/ZY_EthovisionIO/YeLink/Varidation/test1_commands.csv
+Interval:  100 ms
+
+Commands sent:                     1000 of 1000
+Connections succeeded:             1000
+Firmware replies as expected:      1000 of 1000
+Valid commands returning OK:       986 of 986
+Malformed commands rejected (ERR): 14 of 14
+
+Round trip (connect to firmware reply): n=1000, median 9.998, p95 14.018, min 5.825, max 22.798 ms
+Connection setup (connect only): n=1000, median 1.092, p95 1.202, min 0.392, max 2.427 ms

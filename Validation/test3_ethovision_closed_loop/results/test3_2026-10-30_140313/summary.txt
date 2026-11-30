@@ -1,0 +1,39 @@
+YeLink Test 4 (closed loop) - recording 2026-10-30_140313
+Recording length: 615.9 s   edges on all pins: 140   marks: 1
+Clock sync: 304 samples, RTT median 0.55 ms, fit residual RMS 52 us, drift -5.7 ppm
+Roles: IO box = Teensy pin 2, YeLink = Teensy pin 3
+
+Output pulses detected: IO box 35, YeLink 35
+
+Latency of YeLink relative to the IO box (YeLink edge minus IO-box edge; positive = YeLink later)
+  ON  (zone entry): n=35, median 1.42, p95 12.02, min -5.34, max 12.97 ms
+  OFF (zone exit) : n=35, median 1.60, p95 9.54, min -6.02, max 10.43 ms
+  unpaired events: IO-box ON 0, IO-box OFF 0, YeLink ON 0, YeLink OFF 0
+
+Output pulse duration (ON edge to OFF edge)
+  IO box: n=35, median 6322.97, p95 12718.45, min 57.00, max 14457.94 ms
+  YeLink: n=35, median 6316.25, p95 12712.35, min 59.99, max 14456.39 ms
+  YeLink minus IO box, paired pulses: n=35, median -0.90, p95 10.19, min -12.62, max 13.24 ms
+
+Adapter log: 70 TCP rows (35 v=1, 35 v=0)
+  Decomposition of the YeLink latency:
+  IO-box edge -> command received by adapter, ON : n=35, median 1.94, p95 12.54, min -4.80, max 13.49 ms
+  command received by adapter -> YeLink pin, ON : n=35, median -0.53, p95 -0.50, min -0.57, max -0.50 ms
+  IO-box edge -> command received by adapter, OFF: n=35, median 2.13, p95 10.08, min -5.47, max 10.95 ms
+  command received by adapter -> YeLink pin, OFF: n=35, median -0.53, p95 -0.49, min -0.56, max -0.48 ms
+
+EthoVision track export: column 'In zone', 17938 samples, 597.9 s of Trial time, sample interval 33.00 ms
+  zone entries 35, exits 35  (IO-box pulses 35)
+  playback-rate check: IO-box edge time = 1.00000 x EthoVision entry time + const  (entries paired by order (equal counts))
+    slope 1.000 = processed in real time; +0.00 % here
+    residual SD 8.3 ms, range -13.4..30.3 ms (sample quantisation alone gives SD about 9.5 ms)
+  timing of each output relative to the video event (same clock map; offset vs IO-box ON, jitter = SD):
+    IO box ON   n=35, mean +0.0 ms, SD 8.3 ms
+    YeLink ON   n=35, mean +2.9 ms, SD 9.1 ms
+    IO box OFF  n=35, mean -0.9 ms, SD 9.3 ms
+    YeLink OFF  n=35, mean +0.6 ms, SD 9.0 ms
+  IO-box pulse duration minus EthoVision in-zone duration: n=35, median -1.05, p95 14.66, min -28.03, max 36.99 ms
+  NOTE: the export has no shared clock with the Teensy; it checks event counts, durations and playback rate, not absolute latency.
+
+Marks:
+     12.745 s  EthoVision Start pressed

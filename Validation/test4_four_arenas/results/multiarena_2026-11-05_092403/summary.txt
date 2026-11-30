@@ -1,0 +1,84 @@
+YeLink validation 4 (four arenas) - recording 2026-11-05_092403
+Recording length: 612.6 s   edges on all pins: 954   marks: 0
+Clock sync: 354 samples, RTT median 0.44 ms, fit residual RMS 47 us, drift 0.7 ppm
+Note: -
+
+Channels (Teensy pin = Uno pin): pin 2 = Arena 1; pin 3 = Arena 2; pin 4 = Arena 3; pin 5 = Arena 4
+Output pulses detected (ON edge to OFF edge): pin 2: 119, pin 3: 131, pin 4: 124, pin 5: 103
+
+Adapter log: 969 TCP rows. Commands received vs edges recorded per pin:
+  pin 2: v=1 commands 119 vs rising edges 119;  v=0 commands 123 vs falling edges 119
+  pin 3: v=1 commands 131 vs rising edges 131;  v=0 commands 134 vs falling edges 131
+  pin 4: v=1 commands 124 vs rising edges 124;  v=0 commands 128 vs falling edges 124
+  pin 5: v=1 commands 103 vs rising edges 103;  v=0 commands 107 vs falling edges 103
+
+EthoVision export sources: pin 2 <- Raw data-YeLink_test4_v2-Trial     1.xlsx [Track-Arena 1-Subject 1] :: In zone(Zone A / Center-point); pin 3 <- Raw data-YeLink_test4_v2-Trial     1.xlsx [Track-Arena 2-Subject 1] :: In zone(Zone B / Center-point); pin 4 <- Raw data-YeLink_test4_v2-Trial     1.xlsx [Track-Arena 3-Subject 1] :: In zone(Zone C / Center-point); pin 5 <- Raw data-YeLink_test4_v2-Trial     1.xlsx [Track-Arena 4-Subject 1] :: In zone(Zone D / Center-point)
+Sample interval 33.00 ms
+
+Starting offset from a vote over all same-pin edge/event time differences: 950 of 114483 differences agree within 75 ms.
+Alignment: edge time = 0.99999 x EthoVision time + const, fitted on 949 of 953 paired events (initial in-zone entries and events more than one frame (33.3 ms) from the line are left out of the fit); the constant is set so that the median offset of the events used is 0.
+  slope 1.000 = processed in real time; -0.001 % here
+
+First genuine zone transition of each arena (an initial in-zone state at track start is not a transition), offset from the alignment:
+  pin 2 (Arena 1): entry at export t = 1.033 s -> +10.9 ms
+  pin 3 (Arena 2): exit at export t = 0.267 s -> +1.0 ms
+  pin 4 (Arena 3): entry at export t = 1.133 s -> -15.5 ms
+  pin 5 (Arena 4): entry at export t = 1.333 s -> +6.6 ms
+
+Pin 2 - Arena 1  [Raw data-YeLink_test4_v2-Trial     1.xlsx [Track-Arena 1-Subject 1] :: In zone(Zone A / Center-point)]
+  zone entries 119, exits 119; ON edges 119, OFF edges 119
+  unpaired export events: entries 0, exits 0; edges without an export event: ON 0, OFF 0
+  ON  offset from aligned export time: n=119, median -0.00, IQR -5.51 to 2.28, min -28.32, max 10.85 ms
+  OFF offset from aligned export time: n=119, median -0.07, IQR -5.47 to 2.97, min -28.21, max 151.20 ms
+  RESULT: complete one-to-one pairing
+
+Pin 3 - Arena 2  [Raw data-YeLink_test4_v2-Trial     1.xlsx [Track-Arena 2-Subject 1] :: In zone(Zone B / Center-point)]
+  zone entries 131, exits 130  (mouse in zone at the first sample: counted as an entry); ON edges 131, OFF edges 131
+  unpaired export events: entries 0, exits 0; edges without an export event: ON 0, OFF 0; plus 1 OFF edge(s) at the end of the session (all-off)
+  ON  offset from aligned export time (initial entry excluded): n=130, median 0.54, IQR -2.40 to 3.23, min -27.36, max 52.34 ms
+  OFF offset from aligned export time: n=130, median -0.15, IQR -5.00 to 2.93, min -28.62, max 10.87 ms
+  RESULT: complete one-to-one pairing
+
+Pin 4 - Arena 3  [Raw data-YeLink_test4_v2-Trial     1.xlsx [Track-Arena 3-Subject 1] :: In zone(Zone C / Center-point)]
+  zone entries 124, exits 124; ON edges 124, OFF edges 124
+  unpaired export events: entries 0, exits 0; edges without an export event: ON 0, OFF 0
+  ON  offset from aligned export time: n=124, median 0.20, IQR -4.94 to 2.69, min -28.30, max 10.06 ms
+  OFF offset from aligned export time: n=124, median 0.01, IQR -4.83 to 2.44, min -27.12, max 20.21 ms
+  RESULT: complete one-to-one pairing
+
+Pin 5 - Arena 4  [Raw data-YeLink_test4_v2-Trial     1.xlsx [Track-Arena 4-Subject 1] :: In zone(Zone D / Center-point)]
+  zone entries 103, exits 103; ON edges 103, OFF edges 103
+  unpaired export events: entries 0, exits 0; edges without an export event: ON 0, OFF 0
+  ON  offset from aligned export time: n=103, median -0.45, IQR -6.08 to 2.55, min -29.13, max 103.85 ms
+  OFF offset from aligned export time: n=103, median -0.31, IQR -6.09 to 2.09, min -26.01, max 12.68 ms
+  RESULT: complete one-to-one pairing
+
+Initial in-zone entries at track start (EthoVision fires the rule when tracking starts, not at a zone crossing; excluded from the alignment, the offset statistics, the figure and the duration analysis): pin 3 +34 ms
+
+Events more than one frame (33.3 ms) from the aligned export time (initial entries excluded): 3 of 952
+  pin 3 ON  export t =  240.466 s: +52.3 ms
+  pin 2 OFF export t =  481.066 s: +151.2 ms
+  pin 5 ON  export t =  481.133 s: +103.9 ms
+  late edges of different arenas leaving together (within 30 ms): pin 2 OFF +151 ms; pin 5 ON +104 ms at video t = 481.21 s
+
+Median timing offset of each pin from the globally aligned export time (same clock map for all pins):
+  pin 2: ON -0.0 ms, OFF -0.1 ms
+  pin 3: ON +0.5 ms, OFF -0.2 ms
+  pin 4: ON +0.2 ms, OFF +0.0 ms
+  pin 5: ON -0.4 ms, OFF -0.3 ms
+  spread of the per-pin medians: 0.6 ms
+
+Edges on a pin without a zone event of its own arena (leakage / mis-routing): 0  (events of different arenas that happen close together are legitimate and are not cross-talk)
+
+Events of different arenas in the same video frame: 15
+
+Pulse duration minus EthoVision in-zone duration (all arenas):
+  difference: n=475, median -0.30, IQR -4.72 to 4.26, min -102.09, max 147.19 ms
+  R^2 = 0.99996 (n = 475)
+  pin 2 (Arena 1): difference: n=119, median 0.26, IQR -2.93 to 4.48, min -27.92, max 147.19 ms; R^2 0.99995, slope 1.00054
+  pin 3 (Arena 2): difference: n=129, median -0.46, IQR -7.08 to 3.65, min -53.64, max 29.95 ms; R^2 0.99995, slope 0.99919
+  pin 4 (Arena 3): difference: n=124, median -0.54, IQR -4.62 to 4.55, min -28.16, max 29.10 ms; R^2 0.99996, slope 0.99926
+  pin 5 (Arena 4): difference: n=103, median -0.07, IQR -5.54 to 4.42, min -102.09, max 26.30 ms; R^2 0.99997, slope 0.99989
+
+OVERALL: every arena/zone pairs one-to-one with its own pin, no edge without a zone event of its own arena
+NOTE: the export has no shared clock with the Teensy. The alignment checks event counts, order, durations, per-pair edge timing and playback rate; the offset a absorbs the typical EthoVision-to-pin delay, so it does not measure absolute latency.

@@ -1,0 +1,49 @@
+{
+  "label": "2026-11-05_092403",
+  "teensy": "COM15",
+  "channels": {
+    "2": {
+      "name": "Arena 1",
+      "enabled": true
+    },
+    "3": {
+      "name": "Arena 2",
+      "enabled": true
+    },
+    "4": {
+      "name": "Arena 3",
+      "enabled": true
+    },
+    "5": {
+      "name": "Arena 4",
+      "enabled": true
+    }
+  },
+  "note": "",
+  "wall_minus_perf_s": 1793827013.3112693,
+  "clock": {
+    "a": -61222598456.6213,
+    "b": 1000000.718726969,
+    "base_us": 407471309,
+    "n": 354,
+    "rtt_median_ms": 0.44350000098347664,
+    "resid_rms_us": 46.92254824047072,
+    "drift_ppm": 0.7187269689748064
+  },
+  "start_perf": 61630.3552517,
+  "stop_perf": 62242.9202521,
+  "start_wall": "2026-11-05 09:24:03.666521",
+  "levels_start": {
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "levels_end": {
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "teensy_other": []
+}

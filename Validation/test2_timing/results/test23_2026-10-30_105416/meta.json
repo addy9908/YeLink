@@ -1,0 +1,26 @@
+{
+  "label": "2026-10-30_105416",
+  "commands_file": "D:\\ZY_EthovisionIO\\YeLink\\Validation\\Validation2_timing\\test23_commands.csv",
+  "host": "127.0.0.1",
+  "port": 13000,
+  "teensy": "COM15",
+  "wall_minus_perf_s": 1793000299.1785352,
+  "clock": {
+    "a": -368091793975.73047,
+    "b": 1000000.7808133953,
+    "base_us": 3666384258,
+    "n": 118,
+    "rtt_median_ms": 0.5009000014979392,
+    "resid_rms_us": 33.72773631152035,
+    "drift_ppm": 0.7808133952785283
+  },
+  "close_mark_perf": 371898.6611768,
+  "levels_after_close": {
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "stopped_early": false,
+  "teensy_other": []
+}
